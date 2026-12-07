@@ -9,5 +9,5 @@ the Danish power market: prices, batteries, wind and the balance of the grid. R 
 Away from the screen I go on walks, play chess, play Risk with friends, and read about whatever branch of maths has
 caught me that month.
 
-Everything I'm running is at [jacobazu.github.io](https://jacobazu.github.io). Reach me at jacobqazizada12@gmail.com
+Everything I'm running is at [jacobq.dk](https://jacobq.dk). Reach me at jacobqazizada12@gmail.com
 or on [LinkedIn](https://www.linkedin.com/in/jacob-qazizada).
